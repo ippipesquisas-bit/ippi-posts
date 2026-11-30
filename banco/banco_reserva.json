@@ -296,8 +296,8 @@
     "data_referencia": "2026-09",
     "verificado_em": "2026-10-08",
     "legenda": "São Luís é o maior colégio eleitoral do Maranhão, com 756.232 eleitores aptos, cerca de 14,6% do total do estado. A capital vota em 2.273 seções distribuídas em 267 locais.\n\nNa sequência aparecem Imperatriz (194.926), São José de Ribamar (131.211), Timon (124.673) e Caxias (113.428).\n\nJuntas, as cinco maiores cidades reúnem cerca de 25% dos eleitores maranhenses.\n\nFonte: TRE-MA; TSE, Portal de Dados Abertos (Eleitorado Atual, 01/10/2026).\n\nO interior decide a eleição no Maranhão?\n\n#IPPI #DadoDoDia #SãoLuís #Maranhão #Eleitorado #TSE",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-11-30"
   },
   {
     "id": "pol-16",
