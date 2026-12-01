@@ -1,9 +1,9 @@
 {
-  "pilar": "politica",
-  "selo": "POLÍTICA · MARANHÃO",
-  "numero": "756 mil",
-  "manchete": "São Luís tem 756.232 eleitores, 14,6% do eleitorado do Maranhão",
-  "contexto": "Nas Eleições 2026, a capital votou em 2.273 seções de 267 locais. Imperatriz (194.926), São José de Ribamar (131.211), Timon (124.673) e Caxias (113.428) vêm em seguida.",
-  "comparacao": {"rotulo": "Imperatriz (2º maior)", "valor": "194.926"},
-  "fonte": "TRE-MA (30/09/2026) e TSE, Eleitorado Atual, set/2026"
+  "pilar": "saude",
+  "selo": "SAÚDE · MARANHÃO",
+  "numero": "75,6 anos",
+  "manchete": "Maranhense nascido em 2024 tem expectativa de vida de 75,6 anos",
+  "contexto": "Um ano abaixo da média nacional (76,6). Em 2000, a esperança de vida ao nascer no Maranhão era de 69,8 anos.",
+  "comparacao": {"rotulo": "Brasil 2024", "valor": "76,6 anos"},
+  "fonte": "IBGE, Projeções da População, Revisão 2024"
 }
