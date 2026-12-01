@@ -696,8 +696,8 @@
     "data_referencia": "2024-07",
     "verificado_em": "2026-10-08",
     "legenda": "Quem nasce no Maranhão em 2024 tem esperança de vida ao nascer de 75,6 anos, segundo as Projeções da População do IBGE (Revisão 2024).\n\nO estado fica um ano abaixo da média brasileira (76,6 anos). Em 2000, a expectativa maranhense era de 69,8 anos: ganho de quase seis anos no período.\n\nEntre as mulheres, o indicador chega a 78,8 anos; entre os homens, 72,5.\n\nFonte: IBGE, Projeções da População (Revisão 2024), tabela de indicadores implícitos.\n\nO que explica a diferença de seis anos entre homens e mulheres?\n\n#IPPI #DadoDoDia #Maranhão #ExpectativaDeVida #IBGE #SaúdePública",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-01"
   },
   {
     "id": "sau-13",
