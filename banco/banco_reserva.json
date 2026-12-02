@@ -1196,8 +1196,8 @@
     "data_referencia": "2022-08",
     "verificado_em": "2026-10-08",
     "legenda": "No Censo 2022, a taxa de alfabetização do Maranhão entre pessoas de 15 anos ou mais foi 84,95%. Ou seja, 15,05% não sabiam ler e escrever.\n\nÉ a quarta maior taxa de analfabetismo do Brasil, atrás de Alagoas, Piauí e Paraíba. A média nacional é 7,0%.\n\nEm 2010, a taxa maranhense era 20,8%: uma queda de mais de 5 pontos em 12 anos.\n\nFonte: IBGE, Censo Demográfico 2022.\n\nComo acelerar a alfabetização de jovens e adultos? Deixe sua opinião.\n\n#IPPI #DadoDoDia #Censo2022 #Maranhão #Alfabetização #IBGE",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-02"
   },
   {
     "id": "edu-18",

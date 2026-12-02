@@ -428,5 +428,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-01_saude.jpg",
     "metricool_id": 449048207,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-02",
+    "pilar": "educacao",
+    "uf": "MA",
+    "manchete": "Maranhão tem 15,05% de analfabetos entre pessoas de 15 anos ou mais",
+    "numero": "15,05%",
+    "fonte": "IBGE, Censo Demográfico 2022, alfabetização",
+    "fonte_url": "https://servicodados.ibge.gov.br/api/v1/pesquisas/10101/indicadores/126661/resultados/21|22|0",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-02_educacao.jpg",
+    "metricool_id": 450651134,
+    "status": "agendado_metricool"
   }
 ]
