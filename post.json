@@ -1,9 +1,9 @@
 {
-  "pilar": "saude",
-  "selo": "SAÚDE · MARANHÃO",
-  "numero": "75,6 anos",
-  "manchete": "Maranhense nascido em 2024 tem expectativa de vida de 75,6 anos",
-  "contexto": "Um ano abaixo da média nacional (76,6). Em 2000, a esperança de vida ao nascer no Maranhão era de 69,8 anos.",
-  "comparacao": {"rotulo": "Brasil 2024", "valor": "76,6 anos"},
-  "fonte": "IBGE, Projeções da População, Revisão 2024"
+  "pilar": "educacao",
+  "selo": "EDUCAÇÃO · MARANHÃO",
+  "numero": "15,05%",
+  "manchete": "Maranhão tem 15,05% de analfabetos entre pessoas de 15 anos ou mais",
+  "contexto": "No Censo 2022, 84,95% dos maranhenses de 15 anos ou mais eram alfabetizados. A taxa de analfabetismo (15,05%) é a 4ª maior do país; a do Brasil é 7,0%.",
+  "comparacao": {"rotulo": "Brasil 2022", "valor": "7,0%"},
+  "fonte": "IBGE, Censo Demográfico 2022, alfabetização"
 }
