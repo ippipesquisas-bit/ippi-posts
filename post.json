@@ -1,9 +1,9 @@
 {
   "pilar": "educacao",
-  "selo": "EDUCAÇÃO · MARANHÃO",
-  "numero": "15,05%",
-  "manchete": "Maranhão tem 15,05% de analfabetos entre pessoas de 15 anos ou mais",
-  "contexto": "No Censo 2022, 84,95% dos maranhenses de 15 anos ou mais eram alfabetizados. A taxa de analfabetismo (15,05%) é a 4ª maior do país; a do Brasil é 7,0%.",
-  "comparacao": {"rotulo": "Brasil 2022", "valor": "7,0%"},
-  "fonte": "IBGE, Censo Demográfico 2022, alfabetização"
+  "selo": "PIAUÍ × MARANHÃO",
+  "numero": "339 mil",
+  "manchete": "Piauí e Maranhão somam 339,4 mil inscritos no Enem 2026",
+  "contexto": "O Maranhão teve 218.617 inscrições confirmadas e o Piauí, 120.804. Juntos, os dois estados respondem por 6,7% dos 5.051.345 inscritos no país.",
+  "comparacao": {"rotulo": "Maranhão / Piauí", "valor": "218,6 mil / 120,8 mil"},
+  "fonte": "Inep/MEC, Painel do Enem 2026, inscrições confirmadas"
 }
