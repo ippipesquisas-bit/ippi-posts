@@ -1,9 +1,9 @@
 {
-  "pilar": "educacao",
-  "selo": "PIAUÍ × MARANHÃO",
-  "numero": "339 mil",
-  "manchete": "Piauí e Maranhão somam 339,4 mil inscritos no Enem 2026",
-  "contexto": "O Maranhão teve 218.617 inscrições confirmadas e o Piauí, 120.804. Juntos, os dois estados respondem por 6,7% dos 5.051.345 inscritos no país.",
-  "comparacao": {"rotulo": "Maranhão / Piauí", "valor": "218,6 mil / 120,8 mil"},
-  "fonte": "Inep/MEC, Painel do Enem 2026, inscrições confirmadas"
+  "pilar": "institucional",
+  "selo": "IPPI · METODOLOGIA",
+  "numero": "Rejeição",
+  "manchete": "Rejeição: o número que mais importa no segundo turno",
+  "contexto": "A pergunta \"em quem você não votaria de jeito nenhum?\" mostra o teto de cada candidato. Quem tem rejeição alta tem pouco espaço para crescer.",
+  "comparacao": null,
+  "fonte": "IPPI Pesquisas, metodologia"
 }
