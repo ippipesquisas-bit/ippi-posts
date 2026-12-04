@@ -73,8 +73,9 @@
     "contexto": "A pergunta \"em quem você não votaria de jeito nenhum?\" mostra o teto de cada candidato. Quem tem rejeição alta tem pouco espaço para crescer.",
     "comparacao": null,
     "fonte": "IPPI Pesquisas, metodologia",
-    "usado": false,
-    "legenda": "Intenção de voto diz quem está na frente hoje. Rejeição diz quem pode chegar lá.\n\nA pergunta é simples: \"Em qual desses candidatos você não votaria de jeito nenhum?\" O resultado mostra o teto de cada um — se 45% rejeitam um nome, ele dificilmente passa de 55%.\n\nPor isso a rejeição é decisiva em segundo turno e em eleições polarizadas: o candidato com menos rejeição tem mais espaço para receber votos de quem perdeu o seu preferido.\n\nNos relatórios da IPPI, rejeição e intenção de voto aparecem lado a lado.\n\nVocê olha a rejeição quando lê uma pesquisa?\n\n#IPPI #Metodologia #PesquisaEleitoral #Rejeição #Eleições2026"
+    "usado": true,
+    "legenda": "Intenção de voto diz quem está na frente hoje. Rejeição diz quem pode chegar lá.\n\nA pergunta é simples: \"Em qual desses candidatos você não votaria de jeito nenhum?\" O resultado mostra o teto de cada um — se 45% rejeitam um nome, ele dificilmente passa de 55%.\n\nPor isso a rejeição é decisiva em segundo turno e em eleições polarizadas: o candidato com menos rejeição tem mais espaço para receber votos de quem perdeu o seu preferido.\n\nNos relatórios da IPPI, rejeição e intenção de voto aparecem lado a lado.\n\nVocê olha a rejeição quando lê uma pesquisa?\n\n#IPPI #Metodologia #PesquisaEleitoral #Rejeição #Eleições2026",
+    "usado_em": "2026-12-04"
   },
   {
     "id": "ins-07",
