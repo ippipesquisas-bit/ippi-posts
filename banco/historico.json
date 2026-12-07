@@ -465,5 +465,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-04_institucional.jpg",
     "metricool_id": 453774182,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-07",
+    "pilar": "politica",
+    "uf": "PI",
+    "manchete": "Abstenção no Piauí foi de 17,15% no 1º turno de 2026",
+    "numero": "17,15%",
+    "fonte": "TRE-PI e TSE, Eleições 2026, 1º turno (04/10/2026)",
+    "fonte_url": "https://www.tre-pi.jus.br/comunicacao/noticias/2026/Outubro/tre-pi-conclui-apuracao-em-tempo-recorde-e-apresenta-balanco-do-1o-turno-das-eleicoes-2026",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-07_politica.jpg",
+    "metricool_id": 457395021,
+    "status": "agendado_metricool"
   }
 ]
