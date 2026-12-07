@@ -1,9 +1,9 @@
 {
-  "pilar": "institucional",
-  "selo": "IPPI · METODOLOGIA",
-  "numero": "Rejeição",
-  "manchete": "Rejeição: o número que mais importa no segundo turno",
-  "contexto": "A pergunta \"em quem você não votaria de jeito nenhum?\" mostra o teto de cada candidato. Quem tem rejeição alta tem pouco espaço para crescer.",
-  "comparacao": null,
-  "fonte": "IPPI Pesquisas, metodologia"
+  "pilar": "politica",
+  "selo": "POLÍTICA · PIAUÍ",
+  "numero": "17,15%",
+  "manchete": "Abstenção no Piauí foi de 17,15% no 1º turno de 2026",
+  "contexto": "463.875 eleitores aptos não votaram em 4 de outubro. No Brasil, a abstenção foi de 21,08%, quase 4 pontos acima da taxa piauiense.",
+  "comparacao": {"rotulo": "Brasil", "valor": "21,08%"},
+  "fonte": "TRE-PI e TSE, Eleições 2026, 1º turno (04/10/2026)"
 }
