@@ -477,5 +477,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-07_politica.jpg",
     "metricool_id": 457395021,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-08",
+    "pilar": "saude",
+    "uf": "PI",
+    "manchete": "Detecção de HIV no Piauí mais que dobrou em dez anos",
+    "numero": "14,8",
+    "fonte": "Ministério da Saúde, Boletim Epidemiológico HIV/Aids 2026, Tabela 2 (2015–2025)",
+    "fonte_url": "https://www.gov.br/aids/pt-br/central-de-conteudo/boletins-epidemiologicos/2026/boletim_epidemiologico_hiv_aids_2026.pdf/@@display-file/file",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-08_saude.jpg",
+    "metricool_id": 459011427,
+    "status": "agendado_metricool"
   }
 ]
