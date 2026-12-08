@@ -1,9 +1,9 @@
 {
-  "pilar": "politica",
-  "selo": "POLÍTICA · PIAUÍ",
-  "numero": "17,15%",
-  "manchete": "Abstenção no Piauí foi de 17,15% no 1º turno de 2026",
-  "contexto": "463.875 eleitores aptos não votaram em 4 de outubro. No Brasil, a abstenção foi de 21,08%, quase 4 pontos acima da taxa piauiense.",
-  "comparacao": {"rotulo": "Brasil", "valor": "21,08%"},
-  "fonte": "TRE-PI e TSE, Eleições 2026, 1º turno (04/10/2026)"
+  "pilar": "saude",
+  "selo": "SAÚDE · PIAUÍ",
+  "numero": "14,8",
+  "manchete": "Detecção de HIV no Piauí mais que dobrou em dez anos",
+  "contexto": "Em 2025, o Piauí registrou 14,8 casos de HIV por 100 mil habitantes, ante 6,5 em 2015. No Brasil, a taxa ficou em 18,3 por 100 mil no mesmo ano.",
+  "comparacao": {"rotulo": "Brasil, 2025", "valor": "18,3"},
+  "fonte": "Ministério da Saúde, Boletim HIV/Aids 2026 (2015–2025)"
 }
