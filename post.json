@@ -1,9 +1,9 @@
 {
-  "pilar": "saude",
-  "selo": "SAÚDE · PIAUÍ",
-  "numero": "14,8",
-  "manchete": "Detecção de HIV no Piauí mais que dobrou em dez anos",
-  "contexto": "Em 2025, o Piauí registrou 14,8 casos de HIV por 100 mil habitantes, ante 6,5 em 2015. No Brasil, a taxa ficou em 18,3 por 100 mil no mesmo ano.",
-  "comparacao": {"rotulo": "Brasil, 2025", "valor": "18,3"},
-  "fonte": "Ministério da Saúde, Boletim HIV/Aids 2026 (2015–2025)"
+  "pilar": "educacao",
+  "selo": "EDUCAÇÃO · PIAUÍ",
+  "numero": "4,9",
+  "manchete": "Rede pública do Piauí tem Ideb 4,9 no ensino médio",
+  "contexto": "O Ideb da rede pública piauiense no ensino médio subiu de 4,3 (2023) para 4,9 (2025). A rede pública brasileira ficou em 4,3.",
+  "comparacao": {"rotulo": "Rede pública do Brasil, 2025", "valor": "4,3"},
+  "fonte": "Inep/MEC, Ideb 2025, rede pública (divulgado em 05/08/2026)"
 }
