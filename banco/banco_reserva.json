@@ -916,8 +916,8 @@
     "data_referencia": "2025-12",
     "verificado_em": "2026-10-08",
     "legenda": "No ensino médio da rede pública, o Piauí alcançou Ideb 4,9 em 2025. Dois anos antes, o índice era 4,3.\n\nA rede pública do Brasil, no mesmo recorte, chegou a 4,3. O Piauí está entre os três melhores resultados estaduais do país nessa etapa.\n\nNos anos iniciais, a rede pública piauiense marcou 6,1; nos anos finais, 5,2.\n\nFonte: Inep/MEC, Ideb 2025.\n\nQual indicador você acompanha para avaliar a escola pública? Comente.\n\n#IPPI #DadoDoDia #Ideb #Piauí #EscolaPública #EnsinoMédio",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-09"
   },
   {
     "id": "edu-04",

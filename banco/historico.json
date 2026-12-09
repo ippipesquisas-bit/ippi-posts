@@ -489,5 +489,18 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-08_saude.jpg",
     "metricool_id": 459011427,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-09",
+    "pilar": "educacao",
+    "uf": "PI",
+    "manchete": "Rede pública do Piauí tem Ideb 4,9 no ensino médio",
+    "numero": "4,9",
+    "fonte": "Inep/MEC, Ideb 2025, rede pública (divulgado em 05/08/2026)",
+    "fonte_url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-piaui",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-09_educacao.jpg",
+    "metricool_id": 460505305,
+    "banco_id": "edu-03",
+    "status": "agendado_metricool"
   }
 ]
