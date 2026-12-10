@@ -1,9 +1,12 @@
 {
-  "pilar": "educacao",
-  "selo": "EDUCAÇÃO · PIAUÍ",
-  "numero": "4,9",
-  "manchete": "Rede pública do Piauí tem Ideb 4,9 no ensino médio",
-  "contexto": "O Ideb da rede pública piauiense no ensino médio subiu de 4,3 (2023) para 4,9 (2025). A rede pública brasileira ficou em 4,3.",
-  "comparacao": {"rotulo": "Rede pública do Brasil, 2025", "valor": "4,3"},
-  "fonte": "Inep/MEC, Ideb 2025, rede pública (divulgado em 05/08/2026)"
+  "pilar": "politica",
+  "selo": "PIAUÍ × MARANHÃO",
+  "numero": "47,6%",
+  "manchete": "Pobreza atinge 47,6% no Maranhão e 39,7% no Piauí em 2025",
+  "contexto": "Pessoas com renda domiciliar per capita abaixo de US$ 8,30 por dia (linha do Banco Mundial). No Brasil, 24,8%. Em 2024, eram 51,3% no Maranhão e 42,5% no Piauí.",
+  "comparacao": {
+    "rotulo": "Piauí, 2025",
+    "valor": "39,7%"
+  },
+  "fonte": "IBGE, Síntese de Indicadores Sociais 2026, dados de 2025"
 }
