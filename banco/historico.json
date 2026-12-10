@@ -502,5 +502,17 @@
     "metricool_id": 460505305,
     "banco_id": "edu-03",
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-10",
+    "pilar": "comparativo",
+    "uf": "PI+MA",
+    "manchete": "Pobreza atinge 47,6% no Maranhão e 39,7% no Piauí em 2025",
+    "numero": "47,6%",
+    "fonte": "IBGE, Síntese de Indicadores Sociais 2026 (PNAD Contínua 2025), Tabela 2.18",
+    "fonte_url": "https://ftp.ibge.gov.br/Indicadores_Sociais/Sintese_de_Indicadores_Sociais/Sintese_de_Indicadores_Sociais_2026/Tabelas/xlsx/2_Distribuicao_Renda_xlsx.zip",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-10_comparativo.jpg",
+    "metricool_id": 462066627,
+    "status": "agendado_metricool"
   }
 ]
