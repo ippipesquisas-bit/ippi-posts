@@ -86,8 +86,9 @@
     "contexto": "A amostra segue cotas de sexo, idade, escolaridade, renda e região, na mesma proporção do eleitorado do TSE e do Censo. Representatividade vem da proporção, não do tamanho.",
     "comparacao": null,
     "fonte": "IPPI Pesquisas, metodologia",
-    "usado": false,
-    "legenda": "\"Como 600 entrevistas podem representar 100 mil eleitores?\" É a pergunta que mais recebemos.\n\nA resposta é proporção. A amostra é desenhada com cotas: se 52% do eleitorado são mulheres, 52% dos entrevistados serão mulheres. O mesmo vale para faixa etária, escolaridade, renda e região da cidade, com base no cadastro do TSE e no Censo do IBGE.\n\nUma amostra bem proporcionada de 600 pessoas representa melhor do que 5 mil respostas colhidas sem critério numa rede social.\n\nÉ assim que a IPPI desenha todas as suas amostras — e o desenho fica registrado na Justiça Eleitoral.\n\nQuer saber como calculamos o tamanho da amostra? Pergunta nos comentários.\n\n#IPPI #Metodologia #Amostra #PesquisaEleitoral #Estatística"
+    "usado": true,
+    "legenda": "\"Como 600 entrevistas podem representar 100 mil eleitores?\" É a pergunta que mais recebemos.\n\nA resposta é proporção. A amostra é desenhada com cotas: se 52% do eleitorado são mulheres, 52% dos entrevistados serão mulheres. O mesmo vale para faixa etária, escolaridade, renda e região da cidade, com base no cadastro do TSE e no Censo do IBGE.\n\nUma amostra bem proporcionada de 600 pessoas representa melhor do que 5 mil respostas colhidas sem critério numa rede social.\n\nÉ assim que a IPPI desenha todas as suas amostras — e o desenho fica registrado na Justiça Eleitoral.\n\nQuer saber como calculamos o tamanho da amostra? Pergunta nos comentários.\n\n#IPPI #Metodologia #Amostra #PesquisaEleitoral #Estatística",
+    "usado_em": "2026-12-11"
   },
   {
     "id": "ins-08",
