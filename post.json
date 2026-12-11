@@ -1,12 +1,9 @@
 {
-  "pilar": "politica",
-  "selo": "PIAUÍ × MARANHÃO",
-  "numero": "47,6%",
-  "manchete": "Pobreza atinge 47,6% no Maranhão e 39,7% no Piauí em 2025",
-  "contexto": "Pessoas com renda domiciliar per capita abaixo de US$ 8,30 por dia (linha do Banco Mundial). No Brasil, 24,8%. Em 2024, eram 51,3% no Maranhão e 42,5% no Piauí.",
-  "comparacao": {
-    "rotulo": "Piauí, 2025",
-    "valor": "39,7%"
-  },
-  "fonte": "IBGE, Síntese de Indicadores Sociais 2026, dados de 2025"
+  "pilar": "institucional",
+  "selo": "IPPI · BASTIDORES",
+  "numero": "Cotas",
+  "manchete": "Como uma amostra de 600 pessoas representa uma cidade inteira",
+  "contexto": "A amostra segue cotas de sexo, idade, escolaridade, renda e região, na mesma proporção do eleitorado do TSE e do Censo. Representatividade vem da proporção, não do tamanho.",
+  "comparacao": null,
+  "fonte": "IPPI Pesquisas, metodologia"
 }
