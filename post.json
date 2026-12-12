@@ -1,9 +1,12 @@
 {
   "pilar": "institucional",
-  "selo": "IPPI · BASTIDORES",
-  "numero": "Cotas",
-  "manchete": "Como uma amostra de 600 pessoas representa uma cidade inteira",
-  "contexto": "A amostra segue cotas de sexo, idade, escolaridade, renda e região, na mesma proporção do eleitorado do TSE e do Censo. Representatividade vem da proporção, não do tamanho.",
-  "comparacao": null,
-  "fonte": "IPPI Pesquisas, metodologia"
+  "selo": "VOCÊ SABIA? · PIAUÍ",
+  "numero": "2036",
+  "manchete": "População do Piauí deve atingir o pico em 2036: 3,43 milhões",
+  "contexto": "Projeção do IBGE (Revisão 2024): o estado chega a 3.431.896 habitantes em 2036 e recua para 2.977.122 em 2070, cerca de 455 mil a menos. O Brasil só começa a encolher após 2041.",
+  "comparacao": {
+    "rotulo": "Brasil, pico populacional",
+    "valor": "2041"
+  },
+  "fonte": "IBGE, Projeções da População, Revisão 2024 (2000-2070)"
 }
