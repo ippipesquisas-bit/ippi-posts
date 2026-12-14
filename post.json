@@ -1,12 +1,12 @@
 {
-  "pilar": "institucional",
-  "selo": "VOCÊ SABIA? · PIAUÍ",
-  "numero": "2036",
-  "manchete": "População do Piauí deve atingir o pico em 2036: 3,43 milhões",
-  "contexto": "Projeção do IBGE (Revisão 2024): o estado chega a 3.431.896 habitantes em 2036 e recua para 2.977.122 em 2070, cerca de 455 mil a menos. O Brasil só começa a encolher após 2041.",
+  "pilar": "politica",
+  "selo": "POLÍTICA · MARANHÃO",
+  "numero": "19,73%",
+  "manchete": "Abstenção no Maranhão ficou em 19,73% no 1º turno de 2026",
+  "contexto": "Dos 5.183.115 aptos, 1.022.772 não votaram. O índice ficou abaixo da média nacional (21,08%), mas acima do Piauí (17,15%).",
   "comparacao": {
-    "rotulo": "Brasil, pico populacional",
-    "valor": "2041"
+    "rotulo": "Brasil",
+    "valor": "21,08%"
   },
-  "fonte": "IBGE, Projeções da População, Revisão 2024 (2000-2070)"
+  "fonte": "TSE, Resultados Eleições 2026, 1º turno (04/10/2026)"
 }
