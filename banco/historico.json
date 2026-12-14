@@ -539,5 +539,17 @@
     "metricool_id": 464978361,
     "origem": "busca_nova",
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-14",
+    "pilar": "politica",
+    "uf": "MA",
+    "manchete": "Abstenção no Maranhão ficou em 19,73% no 1º turno de 2026",
+    "numero": "19,73%",
+    "fonte": "TSE, Resultados Eleições 2026, 1º turno (04/10/2026)",
+    "fonte_url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/ma/ma-c0001-e006257-u.json",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-14_politica.jpg",
+    "metricool_id": 467306958,
+    "status": "agendado_metricool"
   }
 ]
