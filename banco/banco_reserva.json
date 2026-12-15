@@ -716,8 +716,8 @@
     "data_referencia": "2025-04",
     "verificado_em": "2026-10-08",
     "legenda": "A cobertura da vacina Pneumo 10 em menores de 1 ano chegou a 99,66% no Maranhão, segundo dados da Rede Nacional de Dados em Saúde (RNDS) do Ministério da Saúde atualizados até abril de 2025.\n\nOutras vacinas de 1 a 4 anos também superaram a meta de 95%: DTP 1º reforço (96,69%), Pneumo 10 reforço (96,98%), Meningo C reforço (97,62%) e tríplice viral 1ª dose (97,43%).\n\nO desafio segue nas segundas doses: tríplice viral 2ª dose em 78,73% e varicela em 76,65%.\n\nFonte: Ministério da Saúde/RNDS, divulgado pelo Conass e SES-MA em junho de 2025.\n\nA caderneta do seu filho está em dia?\n\n#IPPI #DadoDoDia #Maranhão #Vacinação #PNI #SUS",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-15"
   },
   {
     "id": "sau-14",

@@ -551,5 +551,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-14_politica.jpg",
     "metricool_id": 467306958,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-15",
+    "pilar": "saude",
+    "uf": "MA",
+    "manchete": "Maranhão superou a meta de vacinação de bebês contra pneumococo",
+    "numero": "99,66%",
+    "fonte": "Ministério da Saúde/RNDS via Conass, dados até abr/2025",
+    "fonte_url": "https://www.conass.org.br/?p=49205",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-15_saude.jpg",
+    "metricool_id": 469093618,
+    "status": "agendado_metricool"
   }
 ]
