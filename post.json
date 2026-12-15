@@ -1,12 +1,12 @@
 {
-  "pilar": "politica",
-  "selo": "POLÍTICA · MARANHÃO",
-  "numero": "19,73%",
-  "manchete": "Abstenção no Maranhão ficou em 19,73% no 1º turno de 2026",
-  "contexto": "Dos 5.183.115 aptos, 1.022.772 não votaram. O índice ficou abaixo da média nacional (21,08%), mas acima do Piauí (17,15%).",
+  "pilar": "saude",
+  "selo": "SAÚDE · MARANHÃO",
+  "numero": "99,66%",
+  "manchete": "Maranhão superou a meta de vacinação de bebês contra pneumococo",
+  "contexto": "Cobertura da vacina Pneumo 10 em menores de 1 ano, segundo a RNDS do Ministério da Saúde, com dados até abril de 2025. A meta nacional é 95%.",
   "comparacao": {
-    "rotulo": "Brasil",
-    "valor": "21,08%"
+    "rotulo": "Meta nacional",
+    "valor": "95%"
   },
-  "fonte": "TSE, Resultados Eleições 2026, 1º turno (04/10/2026)"
+  "fonte": "Ministério da Saúde/RNDS via Conass, dados até abr/2025"
 }
