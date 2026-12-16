@@ -1,12 +1,9 @@
 {
-  "pilar": "saude",
-  "selo": "SAÚDE · MARANHÃO",
-  "numero": "99,66%",
-  "manchete": "Maranhão superou a meta de vacinação de bebês contra pneumococo",
-  "contexto": "Cobertura da vacina Pneumo 10 em menores de 1 ano, segundo a RNDS do Ministério da Saúde, com dados até abril de 2025. A meta nacional é 95%.",
-  "comparacao": {
-    "rotulo": "Meta nacional",
-    "valor": "95%"
-  },
-  "fonte": "Ministério da Saúde/RNDS via Conass, dados até abr/2025"
+  "pilar": "educacao",
+  "selo": "EDUCAÇÃO · SÃO LUÍS",
+  "numero": "6,0",
+  "manchete": "São Luís marca 6,0 nos anos iniciais no Ideb 2025",
+  "contexto": "A rede municipal subiu de 5,5 em 2023 para 6,0, melhor marca da série. Entre as capitais do Nordeste, só Teresina (6,9) e Fortaleza (6,1) ficaram à frente.",
+  "comparacao": {"rotulo": "Em 2023", "valor": "5,5"},
+  "fonte": "MEC/Inep, Ideb 2025, rede municipal de São Luís"
 }
