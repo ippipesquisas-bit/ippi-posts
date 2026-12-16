@@ -1096,8 +1096,8 @@
     "data_referencia": "2025-12",
     "verificado_em": "2026-10-08",
     "legenda": "No Ideb 2025, São Luís marcou 6,0 nos anos iniciais do ensino fundamental, a 14ª nota entre as 26 capitais do país.\n\nEntre as capitais do Nordeste, São Luís é a terceira: atrás de Teresina (6,9) e Fortaleza (6,1), e à frente de Aracaju e Recife (5,8).\n\nNos anos finais, a capital maranhense ficou com 4,4.\n\nFonte: MEC/Inep, Ideb 2025 (via Portal de Prefeitura).\n\nO que você espera da escola pública de São Luís nos próximos anos?\n\n#IPPI #DadoDoDia #Ideb #SãoLuís #Maranhão #EducaçãoMunicipal",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-16"
   },
   {
     "id": "edu-13",

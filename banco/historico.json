@@ -563,5 +563,18 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-15_saude.jpg",
     "metricool_id": 469093618,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-16",
+    "pilar": "educacao",
+    "uf": "MA",
+    "manchete": "São Luís marca 6,0 nos anos iniciais no Ideb 2025",
+    "numero": "6,0",
+    "fonte": "MEC/Inep, Ideb 2025, rede municipal de São Luís (divulgado em 05/08/2026)",
+    "fonte_url": "https://www.terra.com.br/noticias/ideb-2025-confira-o-ranking-geral-das-capitais-brasileiras-na-educacao-municipal,334689834d7d75821c71cdac36a3ace6jvx1er0t.html",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-16_educacao.jpg",
+    "metricool_id": 470792062,
+    "banco_id": "edu-12",
+    "status": "agendado_metricool"
   }
 ]
