@@ -576,5 +576,18 @@
     "metricool_id": 470792062,
     "banco_id": "edu-12",
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-17",
+    "pilar": "comparativo",
+    "uf": "PI+MA",
+    "manchete": "Piauí: mulheres dedicam 25,2 horas semanais a casa e cuidados; Maranhão, 23,6",
+    "numero": "25,2 h",
+    "fonte": "IBGE, PNAD Contínua 2025 – Outras Formas de Trabalho (SIDRA, tabelas 10560 e 10563), divulgada em 16/12/2026",
+    "fonte_url": "https://sidra.ibge.gov.br/tabela/10563",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-17_comparativo.jpg",
+    "metricool_id": 472480390,
+    "origem": "busca_nova",
+    "status": "agendado_metricool"
   }
 ]
