@@ -1,9 +1,12 @@
 {
-  "pilar": "educacao",
-  "selo": "EDUCAÇÃO · SÃO LUÍS",
-  "numero": "6,0",
-  "manchete": "São Luís marca 6,0 nos anos iniciais no Ideb 2025",
-  "contexto": "A rede municipal subiu de 5,5 em 2023 para 6,0, melhor marca da série. Entre as capitais do Nordeste, só Teresina (6,9) e Fortaleza (6,1) ficaram à frente.",
-  "comparacao": {"rotulo": "Em 2023", "valor": "5,5"},
-  "fonte": "MEC/Inep, Ideb 2025, rede municipal de São Luís"
+  "pilar": "politica",
+  "selo": "PIAUÍ × MARANHÃO",
+  "numero": "25,2 h",
+  "manchete": "Piauí: mulheres dedicam 25,2 horas semanais a casa e cuidados; Maranhão, 23,6",
+  "contexto": "Média semanal de trabalho doméstico e de cuidados não remunerado em 2025. Entre os homens, 10,7 horas no Piauí e 11,6 no Maranhão. No Brasil: 25,0 (mulheres) e 12,9 (homens).",
+  "comparacao": {
+    "rotulo": "Homens · PI / MA",
+    "valor": "10,7 h / 11,6 h"
+  },
+  "fonte": "IBGE, PNAD Contínua 2025, Outras Formas de Trabalho"
 }
