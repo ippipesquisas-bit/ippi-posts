@@ -1,12 +1,9 @@
 {
-  "pilar": "politica",
-  "selo": "PIAUÍ × MARANHÃO",
-  "numero": "25,2 h",
-  "manchete": "Piauí: mulheres dedicam 25,2 horas semanais a casa e cuidados; Maranhão, 23,6",
-  "contexto": "Média semanal de trabalho doméstico e de cuidados não remunerado em 2025. Entre os homens, 10,7 horas no Piauí e 11,6 no Maranhão. No Brasil: 25,0 (mulheres) e 12,9 (homens).",
-  "comparacao": {
-    "rotulo": "Homens · PI / MA",
-    "valor": "10,7 h / 11,6 h"
-  },
-  "fonte": "IBGE, PNAD Contínua 2025, Outras Formas de Trabalho"
+  "pilar": "institucional",
+  "selo": "IPPI · SOBRE NÓS",
+  "numero": "PI · MA",
+  "manchete": "A IPPI faz pesquisa e inteligência para o Piauí e o Maranhão",
+  "contexto": "Instituto com sede em Teresina, especializado em pesquisa eleitoral, de opinião e de mercado, monitoramento digital e inteligência para gestão pública.",
+  "comparacao": null,
+  "fonte": "IPPI Pesquisas e Consultorias"
 }
