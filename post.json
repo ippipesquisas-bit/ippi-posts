@@ -1,9 +1,12 @@
 {
   "pilar": "institucional",
-  "selo": "IPPI · SOBRE NÓS",
-  "numero": "PI · MA",
-  "manchete": "A IPPI faz pesquisa e inteligência para o Piauí e o Maranhão",
-  "contexto": "Instituto com sede em Teresina, especializado em pesquisa eleitoral, de opinião e de mercado, monitoramento digital e inteligência para gestão pública.",
-  "comparacao": null,
-  "fonte": "IPPI Pesquisas e Consultorias"
+  "selo": "VOCÊ SABIA? · MARANHÃO",
+  "numero": "47%",
+  "manchete": "No Maranhão, 47% dos moradores urbanos vivem em ruas sem árvores",
+  "contexto": "Censo 2022: 2,22 milhões de pessoas nas áreas urbanas pesquisadas do Maranhão moram em trechos de rua sem nenhuma árvore. No Brasil, a proporção é de 33,7%; no Piauí, 33,2%.",
+  "comparacao": {
+    "rotulo": "Brasil",
+    "valor": "33,7%"
+  },
+  "fonte": "IBGE, Censo 2022, Entorno dos Domicílios (SIDRA, tab. 6591)"
 }
