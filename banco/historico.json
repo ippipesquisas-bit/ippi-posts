@@ -601,5 +601,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-18_institucional.jpg",
     "metricool_id": 474123838,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-19",
+    "pilar": "curiosidade",
+    "uf": "MA",
+    "manchete": "No Maranhão, 47% dos moradores urbanos vivem em ruas sem árvores",
+    "numero": "47%",
+    "fonte": "IBGE, Censo Demográfico 2022, Características urbanísticas do entorno dos domicílios (SIDRA, tabela 6591)",
+    "fonte_url": "https://sidra.ibge.gov.br/tabela/6591",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-19_curiosidade.jpg",
+    "metricool_id": 475636848,
+    "status": "agendado_metricool"
   }
 ]
