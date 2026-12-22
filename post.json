@@ -1,12 +1,9 @@
 {
-  "pilar": "politica",
-  "selo": "POLÍTICA · PIAUÍ",
-  "numero": "2,70 mi",
-  "manchete": "Piauí teve 2.704.758 eleitores aptos a votar no 1º turno de 2026",
-  "contexto": "Compareceram às urnas 2.240.883 eleitores (82,85%) e 463.875 se abstiveram (17,15%). O eleitorado piauiense equivale a 1,7% dos 158,7 milhões de aptos no Brasil.",
-  "comparacao": {
-    "rotulo": "Brasil (aptos)",
-    "valor": "158,7 mi"
-  },
-  "fonte": "TSE, Resultados Eleições 2026, 1º turno (04/10/2026)"
+  "pilar": "saude",
+  "selo": "SAÚDE · PIAUÍ",
+  "numero": "1.607",
+  "manchete": "Piauí tem 1.607 Unidades Básicas de Saúde cadastradas",
+  "contexto": "Censo Nacional das UBS (coleta jun-set/2024): 1.155 centros de saúde, 445 postos de saúde e 7 centros de apoio à saúde da família.",
+  "comparacao": {"rotulo": "Brasil", "valor": "49.738 UBS"},
+  "fonte": "Ministério da Saúde, Censo Nacional das UBS, 2024"
 }
