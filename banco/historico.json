@@ -625,5 +625,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-21_politica.jpg",
     "metricool_id": 478135163,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-22",
+    "pilar": "saude",
+    "uf": "PI",
+    "manchete": "Piauí tem 1.607 Unidades Básicas de Saúde cadastradas",
+    "numero": "1.607",
+    "fonte": "Ministério da Saúde, Censo Nacional das UBS, 2024",
+    "fonte_url": "https://abrasco.org.br/wp-content/uploads/2025/07/SUMARIO-EXECUTIVO-CENSO-DAS-UBS.pdf",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-22_saude.jpg",
+    "metricool_id": 480045692,
+    "status": "agendado_metricool"
   }
 ]

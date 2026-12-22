@@ -536,8 +536,8 @@
     "data_referencia": "2024-09",
     "verificado_em": "2026-10-08",
     "legenda": "O Piauí conta com 1.607 Unidades Básicas de Saúde, segundo o Censo Nacional das UBS realizado pelo Ministério da Saúde em 2024.\n\nSão 1.155 centros de saúde/unidades básicas, 445 postos de saúde e 7 centros de apoio à saúde da família. O Brasil soma 49.738 UBS elegíveis no mesmo levantamento.\n\nA UBS é a porta de entrada do SUS: é onde se faz pré-natal, vacinação, acompanhamento de crônicos e consultas de rotina.\n\nFonte: Ministério da Saúde, Censo Nacional das UBS (coleta jun-set/2024), sumário executivo.\n\nVocê sabe onde fica a UBS do seu bairro?\n\n#IPPI #DadoDoDia #Piauí #UBS #AtençãoPrimária #SUS",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-22"
   },
   {
     "id": "sau-05",
