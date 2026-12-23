@@ -637,5 +637,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-22_saude.jpg",
     "metricool_id": 480045692,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-23",
+    "pilar": "educacao",
+    "uf": "PI",
+    "manchete": "Ideb do ensino médio do Piauí chega a 5,0 em 2025",
+    "numero": "5,0",
+    "fonte": "Inep/MEC, Ideb 2025 (divulgado em 05/08/2026)",
+    "fonte_url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/ideb/ideb-avanca-em-todas-as-etapas-da-educacao-basica-no-piaui",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-23_educacao.jpg",
+    "metricool_id": 481985087,
+    "status": "agendado_metricool"
   }
 ]

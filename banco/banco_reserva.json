@@ -876,8 +876,8 @@
     "data_referencia": "2025-12",
     "verificado_em": "2026-10-08",
     "legenda": "O Ideb do ensino médio do Piauí alcançou 5,0 em 2025. Em 2023, era 4,5.\n\nÉ o maior valor da série histórica do estado, iniciada em 2005, e fica acima da média nacional da etapa, que é 4,5.\n\nO Ideb combina o desempenho dos estudantes no Saeb com as taxas de aprovação do Censo Escolar.\n\nFonte: Inep/MEC, Ideb 2025.\n\nO que explica o avanço do ensino médio piauiense? Comente.\n\n#IPPI #DadoDoDia #Ideb #Piauí #EnsinoMédio #Educação",
-    "usado": false,
-    "usado_em": null
+    "usado": true,
+    "usado_em": "2026-12-23"
   },
   {
     "id": "edu-02",
