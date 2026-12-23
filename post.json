@@ -1,9 +1,9 @@
 {
-  "pilar": "saude",
-  "selo": "SAÚDE · PIAUÍ",
-  "numero": "1.607",
-  "manchete": "Piauí tem 1.607 Unidades Básicas de Saúde cadastradas",
-  "contexto": "Censo Nacional das UBS (coleta jun-set/2024): 1.155 centros de saúde, 445 postos de saúde e 7 centros de apoio à saúde da família.",
-  "comparacao": {"rotulo": "Brasil", "valor": "49.738 UBS"},
-  "fonte": "Ministério da Saúde, Censo Nacional das UBS, 2024"
+  "pilar": "educacao",
+  "selo": "EDUCAÇÃO · PIAUÍ",
+  "numero": "5,0",
+  "manchete": "Ideb do ensino médio do Piauí chega a 5,0 em 2025",
+  "contexto": "O índice subiu de 4,5 (2023) para 5,0 (2025), maior valor da série iniciada em 2005. A média do Brasil na etapa é 4,5.",
+  "comparacao": {"rotulo": "Brasil (ensino médio)", "valor": "4,5"},
+  "fonte": "Inep/MEC, Ideb 2025 (divulgado em 05/08/2026)"
 }
