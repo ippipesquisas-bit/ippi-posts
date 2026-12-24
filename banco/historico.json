@@ -649,5 +649,17 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-23_educacao.jpg",
     "metricool_id": 481985087,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-24",
+    "pilar": "comparativo",
+    "uf": "PI+MA",
+    "manchete": "Maranhão vacinou 74,2 mil gestantes contra o VSR; Piauí, 34,3 mil",
+    "numero": "74,2 mil",
+    "fonte": "Ministério da Saúde, balanço da vacinação de gestantes contra o VSR, dez/2025–dez/2026 (divulgado em 18/12/2026)",
+    "fonte_url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/maranhao/2026/dezembro/em-um-ano-mais-de-74-mil-gestantes-sao-vacinadas-contra-o-vsr-no-maranhao ; https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/piaui/2026/dezembro/em-um-ano-mais-de-34-mil-gestantes-sao-vacinadas-contra-o-vsr-no-piaui",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-24_comparativo.jpg",
+    "metricool_id": 483882553,
+    "status": "agendado_metricool"
   }
 ]
