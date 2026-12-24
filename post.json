@@ -1,9 +1,12 @@
 {
-  "pilar": "educacao",
-  "selo": "EDUCAÇÃO · PIAUÍ",
-  "numero": "5,0",
-  "manchete": "Ideb do ensino médio do Piauí chega a 5,0 em 2025",
-  "contexto": "O índice subiu de 4,5 (2023) para 5,0 (2025), maior valor da série iniciada em 2005. A média do Brasil na etapa é 4,5.",
-  "comparacao": {"rotulo": "Brasil (ensino médio)", "valor": "4,5"},
-  "fonte": "Inep/MEC, Ideb 2025 (divulgado em 05/08/2026)"
+  "pilar": "saude",
+  "selo": "PIAUÍ × MARANHÃO",
+  "numero": "74,2 mil",
+  "manchete": "Maranhão vacinou 74,2 mil gestantes contra o VSR; Piauí, 34,3 mil",
+  "contexto": "Gestantes vacinadas em um ano de oferta da vacina no SUS, de dezembro de 2025 a dezembro de 2026. Juntos, os dois estados somam 108,5 mil gestantes vacinadas.",
+  "comparacao": {
+    "rotulo": "Piauí",
+    "valor": "34,3 mil"
+  },
+  "fonte": "Ministério da Saúde, vacina VSR em gestantes, dez/25–dez/26"
 }
