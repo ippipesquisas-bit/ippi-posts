@@ -1,12 +1,9 @@
 {
   "pilar": "saude",
-  "selo": "PIAUÍ × MARANHÃO",
-  "numero": "74,2 mil",
-  "manchete": "Maranhão vacinou 74,2 mil gestantes contra o VSR; Piauí, 34,3 mil",
-  "contexto": "Gestantes vacinadas em um ano de oferta da vacina no SUS, de dezembro de 2025 a dezembro de 2026. Juntos, os dois estados somam 108,5 mil gestantes vacinadas.",
-  "comparacao": {
-    "rotulo": "Piauí",
-    "valor": "34,3 mil"
-  },
-  "fonte": "Ministério da Saúde, vacina VSR em gestantes, dez/25–dez/26"
+  "selo": "VOCÊ SABIA? · PIAUÍ",
+  "numero": "-8,2%",
+  "manchete": "Piauí teve a 3ª maior queda de nascimentos do país em 2024",
+  "contexto": "Foram 38.438 nascidos em 2024, contra 41.884 em 2023: o menor total da série iniciada em 2003. No Brasil, a queda foi de 5,8%.",
+  "comparacao": {"rotulo": "Brasil 2024", "valor": "-5,8%"},
+  "fonte": "IBGE, Estatísticas do Registro Civil 2024"
 }
