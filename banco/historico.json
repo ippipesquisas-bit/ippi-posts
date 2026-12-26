@@ -661,5 +661,18 @@
     "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-24_comparativo.jpg",
     "metricool_id": 483882553,
     "status": "agendado_metricool"
+  },
+  {
+    "data": "2026-12-26",
+    "pilar": "curiosidade",
+    "uf": "PI",
+    "manchete": "Piauí teve a 3ª maior queda de nascimentos do país em 2024",
+    "numero": "-8,2%",
+    "fonte": "IBGE, Estatísticas do Registro Civil 2024 (divulgadas em dez/2025), via GP1",
+    "fonte_url": "https://www.gp1.com.br/piaui/noticia/2025/12/12/piaui-apresenta-o-menor-numero-de-nascimentos-em-21-anos-diz-ibge-610340.html",
+    "imagem": "https://raw.githubusercontent.com/ippipesquisas-bit/ippi-posts/main/cards/2026/12/2026-12-26_curiosidade.jpg",
+    "metricool_id": 486516440,
+    "banco_id": "sau-07",
+    "status": "agendado_metricool"
   }
 ]
